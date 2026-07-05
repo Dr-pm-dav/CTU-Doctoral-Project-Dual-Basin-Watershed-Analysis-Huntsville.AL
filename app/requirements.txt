@@ -1,0 +1,9 @@
+# Streamlit dashboard — minimal dependency set.
+# The dashboard reads files from data/ and outputs/dissertation/ produced by
+# the notebook pipeline; it does NOT need torch, GEE, lightgbm, or rpy2.
+
+streamlit>=1.35,<2.0
+plotly>=5.22,<6.0
+pandas>=2.1,<2.3
+numpy>=1.26,<2.2
+scipy>=1.11,<1.15
