@@ -98,11 +98,3 @@ On Windows:
 .\launch_dashboard.bat
 ```
 
-## Notes For GitHub Upload
-
-- Upload the folder contents as a GitHub repository, or upload the companion zip
-  created next to this folder.
-- The `.gitignore` keeps generated data, logs, caches, virtual environments, and
-  credentials out of the repository.
-- The notebook, R scripts, and dashboard were copied as-is; inspect
-  `MANIFEST.md` for file hashes.
